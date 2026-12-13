@@ -29,8 +29,8 @@ Other features: anime search by title, genre, studio, voice actor or character; 
 
 ### 2. Install
 ```bash
-git clone <this-repository-url>
-cd <repository-folder>
+git clone https://github.com/Karinkarn2550/YourAnimeList.git
+cd YourAnimeList
 npm install
 ```
 
