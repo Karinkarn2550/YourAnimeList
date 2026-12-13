@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YourAnimeList</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+  <!-- Fixed Top Header -->
+  <header class="navbar">
+    <div class="logo" onclick="navigate('home')">
+      Your<span>Anime</span>List
+    </div>
+
+    <!-- Who is logged in (filled in by app.js; hidden for guests) -->
+    <div class="user-chip" id="userChip" hidden></div>
+
+    <button class="menu-button" onclick="toggleMenu()">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <!-- data-roles = who sees the button:  guest = not logged in,  Viewer / Admin / Developer = logged-in role.
+           No data-roles = everybody. -->
+      <button type="button" data-page="home" onclick="navigate('home')">Home</button>
+      <button type="button" data-page="studios" onclick="navigate('studios')">Studios</button>
+      <button type="button" data-page="manage" data-roles="Admin,Developer" onclick="navigate('manage')">Manage</button>
+      <button type="button" data-page="bookmarks" data-roles="Viewer" onclick="navigate('bookmarks')">My Bookmarks</button>
+      <button type="button" data-page="accounts" data-roles="Admin" onclick="navigate('accounts')">Accounts</button>
+      <button type="button" data-page="system" data-roles="Developer" onclick="navigate('system')">System</button>
+      <button type="button" data-page="account" data-roles="Viewer,Admin,Developer" onclick="navigate('account')">Profile</button>
+      <button type="button" data-page="login" data-roles="guest" onclick="navigate('login')">Log in</button>
+      <button type="button" data-page="signup" data-roles="guest" class="nav-cta" onclick="navigate('signup')">Sign Up</button>
+      <button type="button" data-roles="Viewer,Admin,Developer" class="nav-logout" onclick="handleLogout()">Log out</button>
+    </nav>
+  </header>
+
+  <!-- SPA Container -->
+  <main id="app"></main>
+
+  <footer>
+    YourAnimeList &copy; Database Systems Project — Group 4
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

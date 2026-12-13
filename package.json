@@ -1,0 +1,23 @@
+{
+  "name": "youranimelist-app",
+  "version": "1.0.0",
+  "description": "Animation Production & Management System (CSS326 Database Project)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.9.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "allowScripts": {
+    "bcrypt@5.1.1": true
+  }
+}

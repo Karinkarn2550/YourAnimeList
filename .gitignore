@@ -1,0 +1,5 @@
+# secrets and generated files - never commit or share these
+.env
+node_modules/
+*_preview.sql
+*.log
